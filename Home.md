@@ -21,3 +21,15 @@ Welcome to the POORV wiki!
 4-Extraer el archivo y asignarle ruta de instalacion.
 
 5-Ejecutar el programa.
+
+# Pasos de instalacion de Visual Studio Code
+
+1-Acceder a la pagina oficial https://code.visualstudio.com/
+
+2-Presionar el boton de Download/descargar
+
+3-Buscar la descarga y conceder todos los permisos a la aplicacion.
+
+4-presionar el boton de finalizar.
+
+5-Ejecutar el programa.
