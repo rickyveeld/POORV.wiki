@@ -48,3 +48,15 @@ Welcome to the POORV wiki!
 
 6-Abrir la aplicacion.
 
+# Pasos para la creación de una cuenta en Github
+
+1-Entrar a la pagina de Github https://github.com/
+
+2-entrar al boton de registrarse.
+
+3-ingresar un nombre de usuario, correo y contraseña.
+
+4-verificar el correo.
+
+5-tu cuenta esta lista para usarse.
+
