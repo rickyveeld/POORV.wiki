@@ -28,8 +28,23 @@ Welcome to the POORV wiki!
 
 2-Presionar el boton de Download/descargar
 
-3-Buscar la descarga y conceder todos los permisos a la aplicacion.
+3-Buscar la descarga y conceder todos los permisos a la aplicación.
 
-4-presionar el boton de finalizar.
+4-presionar el botón de finalizar.
 
 5-Ejecutar el programa.
+
+# Pasos de instalación para GIT
+
+1-Acceder a la pagina oficial de GIT https://git-scm.com/downloads
+
+2-Seleccionar el sistema operativo de nuestro dispositivo.
+
+3-Seleccionar la versión de nuestro dispositivo.
+
+4-Conceder los permisos a la aplicación necesarios.
+
+5-Una vez otorgados todos los permisos iniciar la instalación.
+
+6-Abrir la aplicacion.
+
